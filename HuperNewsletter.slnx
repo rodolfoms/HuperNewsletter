@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HuperNewsletter.Ai/HuperNewsletter.Ai.csproj" />
+  <Project Path="HuperNewsletter.Api/HuperNewsletter.Api.csproj" />
+  <Project Path="HuperNewsletter.Core/HuperNewsletter.Core.csproj" />
+  <Project Path="HuperNewsletter.Infra/HuperNewsletter.Infra.csproj" />
+</Solution>
